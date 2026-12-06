@@ -1,0 +1,28 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.conda/
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter / checkpoints
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Local / lab data guardrails
+data/raw/*
+!data/raw/.gitkeep
+*.local.*
+.env
